@@ -11,7 +11,7 @@ result2 = count.numerator # state
 print(result1, result2)
 
 print("===== string =====")
-# METHODS: upper() lower() title() find() replace()
+# METHODS: upper() lower() title() find() replace()555
 
 course = "AI Python FullStack"
 result = type(course)
